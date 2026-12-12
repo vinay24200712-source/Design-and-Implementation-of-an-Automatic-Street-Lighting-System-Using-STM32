@@ -242,7 +242,7 @@ GND  -----| GND           |
 
 ---
 
-## Expected Output
+## Output
 
 <img width="589" height="497" alt="image" src="https://github.com/user-attachments/assets/106c0538-ac43-403c-a1b3-afd2fb6cb578" />
 
